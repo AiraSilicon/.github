@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" font-family="Arial,sans-serif" font-size="18" fill="#14284b">
+<title>Four rising edges with valid high. Only edges 12 and 13 accept a word.</title>
+<rect width="920" height="256" rx="14" fill="#f5f8fe"/>
+<rect x="530" y="12" width="360" height="232" rx="10" fill="#e2ecff"/>
+<g text-anchor="middle" font-weight="bold"><text x="260" y="39">10</text><text x="440" y="39">11</text><text x="620" y="39">12</text><text x="800" y="39">13</text></g>
+<g font-weight="bold"><text x="28" y="39">Rising edge</text><text x="28" y="79">Clock</text><text x="28" y="117">Valid</text><text x="28" y="155">Ready</text><text x="28" y="194">Data</text><text x="28" y="232">Receiver</text></g>
+<path d="M260 49V209M440 49V209M620 49V209M800 49V209" stroke="#91a8d5" stroke-dasharray="4 4"/>
+<g fill="none" stroke-width="3"><path d="M170 84H260V59H350V84H440V59H530V84H620V59H710V84H800V59H890" stroke="#37496a"/>
+<path d="M170 105H890 M170 157H530V134H890 M170 174H699L721 202H890 M170 202H699L721 174H890" stroke="#1d4ed8"/></g>
+<g text-anchor="middle"><text x="440" y="194">0x35</text><text x="800" y="194">0x35</text><text x="260" y="232">Wait</text><text x="440" y="232">Wait</text><g fill="#1d4ed8" font-weight="bold"><text x="620" y="232">Accept 1</text><text x="800" y="232">Accept 2</text></g></g>
+</svg>
