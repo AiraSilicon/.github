@@ -4,6 +4,17 @@
 
 Based in **Hyderabad, India**, AiraSilicon brings digital design, verification, firmware and lab engineers together to build and test semiconductor systems. We follow a design from the first RTL simulation through FPGA prototyping to the first boot on silicon.
 
+## Run an engineering example
+
+Each project includes a test suite. Clone the repository, open its directory and run `make test`. The examples use simulation or synthetic inputs, so you can try them without a board.
+
+| Project | Question to investigate | Tools |
+| --- | --- | --- |
+| [RTL verification](https://github.com/AiraSilicon/rtl-verification) | Can a monitor catch a payload change on the acceptance edge? | Icarus Verilog, Python 3 |
+| [FPGA prototyping](https://github.com/AiraSilicon/fpga-prototyping) | What happens when a new event arrives as firmware clears the previous one? | Icarus Verilog |
+| [Embedded firmware](https://github.com/AiraSilicon/embedded-firmware) | Should the driver accept a sample on the last permitted poll? | C11 compiler |
+| [Silicon validation](https://github.com/AiraSilicon/silicon-validation) | Does an earlier boot banner mean the system responds sooner? | Python 3.9+ |
+
 ## From a register write to a working system
 
 Imagine a processor that can read a device ID, but never receives an interrupt after starting a transfer. Where would you look first?
